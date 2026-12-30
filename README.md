@@ -1,10 +1,10 @@
 # Offene Lehrstellen in der Schweiz
 
-Offene Lehrstellen für Lernende in der Schweiz, auf Deutsch, Französisch und Italienisch, direkt von den Karriereseiten der Arbeitgeber und täglich aktualisiert. Neu in den letzten 14 Tagen, neueste zuerst: 4. Jeder Jobtitel führt zum Stelleninserat auf FoundRole.
+Offene Lehrstellen für Lernende in der Schweiz, auf Deutsch, Französisch und Italienisch, direkt von den Karriereseiten der Arbeitgeber und täglich aktualisiert. Neu in den letzten 14 Tagen, neueste zuerst: 9. Jeder Jobtitel führt zum Stelleninserat auf FoundRole.
 
-## 4 Stellen nach Kategorie
+## 9 Stellen nach Kategorie
 
-- [Lehrstellen](#lehrstellen): 3
+- [Lehrstellen](#lehrstellen): 8
 - [Places d'apprentissage](#places-dapprentissage): 0
 - [Posti di apprendistato](#posti-di-apprendistato): 1
 
@@ -23,8 +23,13 @@ Weitere [Lehrstellen auf FoundRole](https://ch.foundrole.com/jobs?query=Lehrstel
 
 | Stelle | Unternehmen | Ort | Lohn | Veröffentlicht |
 | --- | --- | --- | --- | --- |
+| [Lernender Verkauf EFZ/ EBA Polynatura w/m/d](https://ch.foundrole.com/jobs/lernender-verkauf-efz-eba-polynatura-at-fenaco-01a26734-de00-7cc3-8581-5cd67f003bee?utm_source=github&utm_medium=repo&utm_campaign=ch-lehrstellen) | fenaco | Neftenbach, Zürich |  | 30.12.2026 |
+| [Lehrstelle Fachfrau/mann Gesundheit EFZ (Erwachsene)](https://ch.foundrole.com/jobs/lehrstelle-fachfrau-mann-gesundheit-efz-erwachsene-at-senevita-ag-01a2c5c7-3b07-7a14-a2d4-1d5f4430142a?utm_source=github&utm_medium=repo&utm_campaign=ch-lehrstellen) | Senevita AG | Murten, Freiburg |  | 29.12.2026 |
 | [Lehre als Polymechaniker:in EFZ Fachrichtung Instandhaltung 2027](https://ch.foundrole.com/jobs/lehre-als-polymechaniker-in-efz-fachrichtung-instandhaltung-at-emmi-group-01a2c126-5eb9-7e6b-a42e-f6317cd70285?utm_source=github&utm_medium=repo&utm_campaign=ch-lehrstellen) | Emmi Group | Bischofszell, Thurgau |  | 29.12.2026 |
 | [Lehrstelle Fachfrau / Fachmann Betriebsunterhalt EFZ – Hausdienst (Start August 2027)](https://ch.foundrole.com/jobs/lehrstelle-fachfrau-fachmann-betriebsunterhalt-efz-hausdienst-at-gemeinde-hinwil-01a2bf56-bfe1-70a6-a8d3-4188cf855644?utm_source=github&utm_medium=repo&utm_campaign=ch-lehrstellen) | Gemeinde Hinwil | Hinwil, Zürich |  | 28.12.2026 |
+| [Lernende/r Kauffrau/-mann EBA](https://ch.foundrole.com/jobs/lernende-r-kauffrau-mann-eba-at-novartis-pharma-ag-01a2ac2e-a406-75ec-a7f7-e910283c8e11?utm_source=github&utm_medium=repo&utm_campaign=ch-lehrstellen) | Novartis Pharma AG | Basel, Basel-Stadt | 850 CHF/Monat | 24.12.2026 |
+| [Lernende/r Tierpfleger/in EFZ, Fachrichtung Versuchstiere](https://ch.foundrole.com/jobs/lernende-r-tierpfleger-in-efz-fachrichtung-versuchstiere-at-novartis-pharma-ag-01a2af08-ac2b-7466-8f68-77d64a48f7aa?utm_source=github&utm_medium=repo&utm_campaign=ch-lehrstellen) | Novartis Pharma AG | Basel, Basel-Stadt | 850 CHF/Monat | 24.12.2026 |
+| [Detailhandelslehre EBA/EFZ (m/w/d) / Stadt St. Gallen / Startdatum 01.08.26](https://ch.foundrole.com/jobs/detailhandelslehre-eba-efz-stadt-startdatum-01-08-26-at-h-and-m-group-01a2a936-567e-708e-8cc8-dee549e207bc?utm_source=github&utm_medium=repo&utm_campaign=ch-lehrstellen) | H&M Group | St. Gallen, St. Gallen |  | 24.12.2026 |
 | [Lehrstelle Hauswirtschaft](https://ch.foundrole.com/jobs/lehrstelle-hauswirtschaft-at-senevita-ag-01a2a7e4-234c-7b45-b226-2daa79c71fe1?utm_source=github&utm_medium=repo&utm_campaign=ch-lehrstellen) | Senevita AG | Pratteln, Basel-Land |  | 24.12.2026 |
 
 ## Places d'apprentissage
