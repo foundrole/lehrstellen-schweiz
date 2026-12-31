@@ -1,10 +1,10 @@
 # Offene Lehrstellen in der Schweiz
 
-Offene Lehrstellen für Lernende in der Schweiz, auf Deutsch, Französisch und Italienisch, direkt von den Karriereseiten der Arbeitgeber und täglich aktualisiert. Neu in den letzten 14 Tagen, neueste zuerst: 9. Jeder Jobtitel führt zum Stelleninserat auf FoundRole.
+Offene Lehrstellen für Lernende in der Schweiz, auf Deutsch, Französisch und Italienisch, direkt von den Karriereseiten der Arbeitgeber und täglich aktualisiert. Neu in den letzten 14 Tagen, neueste zuerst: 14. Jeder Jobtitel führt zum Stelleninserat auf FoundRole.
 
-## 9 Stellen nach Kategorie
+## 14 Stellen nach Kategorie
 
-- [Lehrstellen](#lehrstellen): 8
+- [Lehrstellen](#lehrstellen): 13
 - [Places d'apprentissage](#places-dapprentissage): 0
 - [Posti di apprendistato](#posti-di-apprendistato): 1
 
@@ -23,10 +23,15 @@ Weitere [Lehrstellen auf FoundRole](https://ch.foundrole.com/jobs?query=Lehrstel
 
 | Stelle | Unternehmen | Ort | Lohn | Veröffentlicht |
 | --- | --- | --- | --- | --- |
+| [Lehrstelle Fachfrau / Fachmann Betriebsunterhalt EFZ 2027 - Fachrichtung Hausdienst](https://ch.foundrole.com/jobs/lehrstelle-fachfrau-fachmann-betriebsunterhalt-efz-fachrichtung-hausdienst-at-spital-mannedorf-01a2c76b-ac31-7fcd-9d8f-9b5212ae689a?utm_source=github&utm_medium=repo&utm_campaign=ch-lehrstellen) | Spital Männedorf | Maennedorf, Zürich |  | 30.12.2026 |
+| [Lehrstelle Schreiner EFZ Fensterbau (alle) Beginn 2027 - Goldach](https://ch.foundrole.com/jobs/lehrstelle-schreiner-efz-fensterbau-beginn-at-vogel-fensterbauer-ag-01a2c863-33c2-7b69-aaba-4a82d6fb530e?utm_source=github&utm_medium=repo&utm_campaign=ch-lehrstellen) | Vogel Fensterbauer AG | Goldach SG, St. Gallen |  | 30.12.2026 |
+| [Lehrstelle als Kauffrau/Kaufmann EFZ (Branche Dienstleistung & Administration)](https://ch.foundrole.com/jobs/lehrstelle-als-kauffrau-kaufmann-efz-at-securitas-ag-swiss-guarding-company-01a2c79b-2a1b-739d-a997-cbecbd7191cd?utm_source=github&utm_medium=repo&utm_campaign=ch-lehrstellen) | Securitas AG, Swiss Guarding Company | Basel, Basel-Stadt |  | 30.12.2026 |
+| [Lernender Detailhandel EFZ/ EBA Polynatura w/m/d w/m/d](https://ch.foundrole.com/jobs/lernender-detailhandel-efz-eba-polynatura-at-fenaco-01a2c6cb-01a5-757d-b64f-acb217060b61?utm_source=github&utm_medium=repo&utm_campaign=ch-lehrstellen) | fenaco | Zürich, Zürich |  | 30.12.2026 |
 | [Lernender Verkauf EFZ/ EBA Polynatura w/m/d](https://ch.foundrole.com/jobs/lernender-verkauf-efz-eba-polynatura-at-fenaco-01a26734-de00-7cc3-8581-5cd67f003bee?utm_source=github&utm_medium=repo&utm_campaign=ch-lehrstellen) | fenaco | Neftenbach, Zürich |  | 30.12.2026 |
 | [Lehrstelle Fachfrau/mann Gesundheit EFZ (Erwachsene)](https://ch.foundrole.com/jobs/lehrstelle-fachfrau-mann-gesundheit-efz-erwachsene-at-senevita-ag-01a2c5c7-3b07-7a14-a2d4-1d5f4430142a?utm_source=github&utm_medium=repo&utm_campaign=ch-lehrstellen) | Senevita AG | Murten, Freiburg |  | 29.12.2026 |
 | [Lehre als Polymechaniker:in EFZ Fachrichtung Instandhaltung 2027](https://ch.foundrole.com/jobs/lehre-als-polymechaniker-in-efz-fachrichtung-instandhaltung-at-emmi-group-01a2c126-5eb9-7e6b-a42e-f6317cd70285?utm_source=github&utm_medium=repo&utm_campaign=ch-lehrstellen) | Emmi Group | Bischofszell, Thurgau |  | 29.12.2026 |
 | [Lehrstelle Fachfrau / Fachmann Betriebsunterhalt EFZ – Hausdienst (Start August 2027)](https://ch.foundrole.com/jobs/lehrstelle-fachfrau-fachmann-betriebsunterhalt-efz-hausdienst-at-gemeinde-hinwil-01a2bf56-bfe1-70a6-a8d3-4188cf855644?utm_source=github&utm_medium=repo&utm_campaign=ch-lehrstellen) | Gemeinde Hinwil | Hinwil, Zürich |  | 28.12.2026 |
+| [Lehrstelle als Landwirt:in EFZ 2027 (Zweitausbildung/nach Matura/Nachholbildung)](https://ch.foundrole.com/jobs/lehrstelle-als-landwirt-in-efz-at-lebensart-barau-01a2b059-7202-7a4b-a46d-3028e1880e35?utm_source=github&utm_medium=repo&utm_campaign=ch-lehrstellen) | Lebensart Bärau | Bärau, Bern |  | 25.12.2026 |
 | [Lernende/r Kauffrau/-mann EBA](https://ch.foundrole.com/jobs/lernende-r-kauffrau-mann-eba-at-novartis-pharma-ag-01a2ac2e-a406-75ec-a7f7-e910283c8e11?utm_source=github&utm_medium=repo&utm_campaign=ch-lehrstellen) | Novartis Pharma AG | Basel, Basel-Stadt | 850 CHF/Monat | 24.12.2026 |
 | [Lernende/r Tierpfleger/in EFZ, Fachrichtung Versuchstiere](https://ch.foundrole.com/jobs/lernende-r-tierpfleger-in-efz-fachrichtung-versuchstiere-at-novartis-pharma-ag-01a2af08-ac2b-7466-8f68-77d64a48f7aa?utm_source=github&utm_medium=repo&utm_campaign=ch-lehrstellen) | Novartis Pharma AG | Basel, Basel-Stadt | 850 CHF/Monat | 24.12.2026 |
 | [Detailhandelslehre EBA/EFZ (m/w/d) / Stadt St. Gallen / Startdatum 01.08.26](https://ch.foundrole.com/jobs/detailhandelslehre-eba-efz-stadt-startdatum-01-08-26-at-h-and-m-group-01a2a936-567e-708e-8cc8-dee549e207bc?utm_source=github&utm_medium=repo&utm_campaign=ch-lehrstellen) | H&M Group | St. Gallen, St. Gallen |  | 24.12.2026 |
