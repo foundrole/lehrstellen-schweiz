@@ -1,11 +1,11 @@
 # Offene Lehrstellen in der Schweiz
 
-Offene Lehrstellen für Lernende in der Schweiz, auf Deutsch, Französisch und Italienisch, direkt von den Karriereseiten der Arbeitgeber und täglich aktualisiert. Neu in den letzten 14 Tagen, neueste zuerst: 14. Jeder Jobtitel führt zum Stelleninserat auf FoundRole.
+Offene Lehrstellen für Lernende in der Schweiz, auf Deutsch, Französisch und Italienisch, direkt von den Karriereseiten der Arbeitgeber und täglich aktualisiert. Neu in den letzten 14 Tagen, neueste zuerst: 22. Jeder Jobtitel führt zum Stelleninserat auf FoundRole.
 
-## 14 Stellen nach Kategorie
+## 22 Stellen nach Kategorie
 
-- [Lehrstellen](#lehrstellen): 13
-- [Places d'apprentissage](#places-dapprentissage): 0
+- [Lehrstellen](#lehrstellen): 20
+- [Places d'apprentissage](#places-dapprentissage): 1
 - [Posti di apprendistato](#posti-di-apprendistato): 1
 
 ## Mehr auf FoundRole
@@ -23,6 +23,13 @@ Weitere [Lehrstellen auf FoundRole](https://ch.foundrole.com/jobs?query=Lehrstel
 
 | Stelle | Unternehmen | Ort | Lohn | Veröffentlicht |
 | --- | --- | --- | --- | --- |
+| [Lehrstelle als Kauffrau / Kaufmann EFZ](https://ch.foundrole.com/jobs/lehrstelle-als-kauffrau-kaufmann-efz-at-gemeindeverwaltung-neuenkirch-01a2cf03-dcda-7ccb-8ad5-6c84b8a14e11?utm_source=github&utm_medium=repo&utm_campaign=ch-lehrstellen) | Gemeindeverwaltung Neuenkirch | Neuenkirch, Luzern |  | 31.12.2026 |
+| [Lernende/-r Fachfrau/-mann Betriebsunterhalt EFZ, Gebäudebetrieb Monteceneri 1](https://ch.foundrole.com/jobs/lernende-r-fachfrau-mann-betriebsunterhalt-efz-gebaudebetrieb-monteceneri-1-at-schweizerische-bundesverwaltung-01a2ce87-2025-7a84-9f90-e465ad88da46?utm_source=github&utm_medium=repo&utm_campaign=ch-lehrstellen) | Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport VBS · Schweizerische Bundesverwaltung | Rivera, Lehrbeginn: 01.08.2027, Schweiz |  | 31.12.2026 |
+| [Lernende/-r Fachfrau/-mann Betriebsunterhalt EFZ, Gebäudebetrieb Monteceneri](https://ch.foundrole.com/jobs/lernende-r-fachfrau-mann-betriebsunterhalt-efz-gebaudebetrieb-monteceneri-at-schweizerische-bundesverwaltung-01a2ce87-2026-7553-8886-379f74ee08fe?utm_source=github&utm_medium=repo&utm_campaign=ch-lehrstellen) | Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport VBS · Schweizerische Bundesverwaltung | Rivera, Lehrbeginn: 01.08.2027, Schweiz |  | 31.12.2026 |
+| [Lernende/-r Logistiker/-in EFZ, Fachrichtung Lager](https://ch.foundrole.com/jobs/lernende-r-logistiker-in-efz-fachrichtung-lager-at-schweizerische-bundesverwaltung-01a2ce87-2026-70ab-b922-ee8cc3078957?utm_source=github&utm_medium=repo&utm_campaign=ch-lehrstellen) | Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport VBS · Schweizerische Bundesverwaltung | Riazzino, Tessin |  | 31.12.2026 |
+| [Lernende/-r Automobil-Mechatroniker/-in EFZ, Fachrichtung Nutzfahrzeuge](https://ch.foundrole.com/jobs/lernende-r-automobil-mechatroniker-in-efz-fachrichtung-nutzfahrzeuge-at-schweizerische-bundesverwaltung-01a2ce87-1f29-764a-8ec2-2214ae43ee8c?utm_source=github&utm_medium=repo&utm_campaign=ch-lehrstellen) | Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport VBS · Schweizerische Bundesverwaltung | Rivera, Schweiz |  | 31.12.2026 |
+| [Lernende/-r Fachfrau/-mann Betriebsunterhalt EFZ, Support Luftwaffe](https://ch.foundrole.com/jobs/lernende-r-fachfrau-mann-betriebsunterhalt-efz-support-luftwaffe-at-schweizerische-bundesverwaltung-01a2ce87-1f28-7d16-b2da-c76b142cf25c?utm_source=github&utm_medium=repo&utm_campaign=ch-lehrstellen) | Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport VBS · Schweizerische Bundesverwaltung | Riazzino, Tessin |  | 31.12.2026 |
+| [Lernende/-r Fachfrau/-mann Betriebsunterhalt EFZ, Gebäudebetrieb Isone](https://ch.foundrole.com/jobs/lernende-r-fachfrau-mann-betriebsunterhalt-efz-gebaudebetrieb-at-schweizerische-bundesverwaltung-01a2ce87-1f28-7693-82fe-054d895d3140?utm_source=github&utm_medium=repo&utm_campaign=ch-lehrstellen) | Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport VBS · Schweizerische Bundesverwaltung | Isone, Tessin |  | 31.12.2026 |
 | [Lehrstelle Fachfrau / Fachmann Betriebsunterhalt EFZ 2027 - Fachrichtung Hausdienst](https://ch.foundrole.com/jobs/lehrstelle-fachfrau-fachmann-betriebsunterhalt-efz-fachrichtung-hausdienst-at-spital-mannedorf-01a2c76b-ac31-7fcd-9d8f-9b5212ae689a?utm_source=github&utm_medium=repo&utm_campaign=ch-lehrstellen) | Spital Männedorf | Maennedorf, Zürich |  | 30.12.2026 |
 | [Lehrstelle Schreiner EFZ Fensterbau (alle) Beginn 2027 - Goldach](https://ch.foundrole.com/jobs/lehrstelle-schreiner-efz-fensterbau-beginn-at-vogel-fensterbauer-ag-01a2c863-33c2-7b69-aaba-4a82d6fb530e?utm_source=github&utm_medium=repo&utm_campaign=ch-lehrstellen) | Vogel Fensterbauer AG | Goldach SG, St. Gallen |  | 30.12.2026 |
 | [Lehrstelle als Kauffrau/Kaufmann EFZ (Branche Dienstleistung & Administration)](https://ch.foundrole.com/jobs/lehrstelle-als-kauffrau-kaufmann-efz-at-securitas-ag-swiss-guarding-company-01a2c79b-2a1b-739d-a997-cbecbd7191cd?utm_source=github&utm_medium=repo&utm_campaign=ch-lehrstellen) | Securitas AG, Swiss Guarding Company | Basel, Basel-Stadt |  | 30.12.2026 |
@@ -41,6 +48,7 @@ Weitere [Lehrstellen auf FoundRole](https://ch.foundrole.com/jobs?query=Lehrstel
 
 | Stelle | Unternehmen | Ort | Lohn | Veröffentlicht |
 | --- | --- | --- | --- | --- |
+| [Apprentissage de logisticienne/logisticien-AFP - Valais (francophone)](https://ch.foundrole.com/jobs/apprentissage-de-logisticienne-logisticien-afp-valais-at-post-ch-ag-01a2d077-7cdb-7aba-9156-e93f24bb4b49?utm_source=github&utm_medium=repo&utm_campaign=ch-lehrstellen) | Post CH AG | Vetroz, Wallis |  | 30.12.2026 |
 
 ## Posti di apprendistato
 
